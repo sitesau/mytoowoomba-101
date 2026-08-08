@@ -1,0 +1,19 @@
+{
+  "wheel_id": 159,
+  "structure": "umbrella",
+  "slug": "mytoowoomba-101",
+  "project": "plumbers-toowoomba-comparison-b968e42423e0bddd70086b30c494e7670",
+  "parent_t1_ref": "mytoowoomba-150",
+  "node_role": "feeder",
+  "money_target": "mytoowoomba.com.au",
+  "primary_kw": "plumbers toowoomba comparison",
+  "intended_url": "https://aumedia.neocities.org/plumbers-toowoomba-comparison-b968e42423e0bddd70086b30c494e7670/",
+  "writeback_nonce": "3387b3a718b75414",
+  "links": [
+    {
+      "target_url": "https://plumbers-toowoomba-8c943ea00cb2677b62921fb7837c2bff72f9e5aa.surge.sh/",
+      "anchor": "plumbers toowoomba",
+      "rel": "follow"
+    }
+  ]
+}
